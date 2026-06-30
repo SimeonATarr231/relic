@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Relic — Digital Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,600;1,500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="app-wrapper">
+      <header class="site-header">
+        <div class="header-top">
+          <span class="site-label">RELIC</span>
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle theme"
+          >
+            ☀
+          </button>
+        </div>
+        <span class="site-sublabel"
+          >Digital Archive — Permanent Collection</span
+        >
+      </header>
+
+      <main class="main-content">
+        <div
+          class="artifact-grid"
+          id="artifactGrid"
+          aria-label="Artifact collection"
+        >
+          <!-- Artifact tiles injected by JavaScript -->
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-left">
+          <span class="footer-brand">RELIC</span>
+          <span class="footer-meta">Digital Archive &mdash; v1.0</span>
+          <span class="footer-legal"
+            >&copy; 2025 Tarr. All rights reserved.</span
+          >
+        </div>
+        <div class="footer-right">
+          <span class="footer-credit">Designed &amp; Built by</span>
+          <a
+            class="footer-name"
+            href="https://github.com/SimeonATarr231"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Simeon Aseon Tarr
+          </a>
+        </div>
+      </footer>
+    </div>
+
+    <!-- LIGHTBOX OVERLAY -->
+    <div class="lightbox" id="lightbox" hidden aria-hidden="true">
+      <button
+        class="lightbox-close"
+        id="lightboxClose"
+        aria-label="Close viewer"
+      >
+        ✕
+      </button>
+      <button
+        class="lightbox-nav lightbox-prev"
+        id="lightboxPrev"
+        aria-label="Previous artifact"
+      >
+        ←
+      </button>
+
+      <div class="lightbox-content">
+        <div class="lightbox-frame" id="lightboxFrame"></div>
+        <div class="lightbox-placard">
+          <span class="placard-index" id="placardIndex">01 / 12</span>
+          <h2 class="placard-name" id="placardName"></h2>
+          <span class="placard-origin" id="placardOrigin"></span>
+          <span class="placard-era" id="placardEra"></span>
+          <p class="placard-note" id="placardNote"></p>
+        </div>
+      </div>
+      <button
+        class="lightbox-nav lightbox-next"
+        id="lightboxNext"
+        aria-label="Next artifact"
+      >
+        →
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
